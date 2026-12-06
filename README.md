@@ -20,6 +20,8 @@
 
 > A high-performance filter filesystem in Go (FUSE on Linux, WinFsp on Windows) that mounts any directory with fine-grained pattern-based visibility filtering — read-only or read-write — so tools and users only ever see the files they're supposed to.
 
+![FilterFilesystem](docs/hero.svg)
+
 ## 🧭 Vision
 
 Sometimes a program should only see part of a directory, and the usual answers are all bad: copy the
